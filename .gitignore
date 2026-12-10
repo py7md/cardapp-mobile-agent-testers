@@ -8,3 +8,12 @@ demo-app/ios/
 demo-app/.expo/
 .DS_Store
 __pycache__/
+# Cardapp test source generated files
+/app/node_modules/
+/app/dist/
+/app/android/.gradle/
+/app/android/build/
+/app/android/app/build/
+/app/android/app/src/main/assets/public/
+/app/ios/App/App/public/
+/app/ios/App/App/capacitor.config.json
